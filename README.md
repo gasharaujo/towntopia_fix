@@ -4,7 +4,7 @@ Addon para **Minecraft 1.21.1**, **NeoForge 21.1.238+** e **TownTopia 0.1.2 ou s
 
 ## Instalação
 
-Substitua a versão anterior por `gashs-towntopia-fix-neoforge-1.21.1-1.1.1.jar` na pasta `mods`, junto com o TownTopia e o GeckoLib. Para um servidor dedicado, instale o addon também nos clientes.
+Substitua a versão anterior por `gashs-towntopia-fix-neoforge-1.21.1-1.2.0.jar` na pasta `mods`, junto com o TownTopia e o GeckoLib. Para um servidor dedicado, instale o addon também nos clientes.
 
 ## TownKit
 
@@ -21,6 +21,10 @@ appliedEnergistics = true
 ```
 
 Coloque uma **Interface** do Refined Storage ou uma **ME Interface** do AE2 em um Armazém do TownTopia, numa posição acessível aos aldeões. O AE2 aceita a interface em bloco ou no cabo. Com a interface ativa e conectada, os aldeões podem consultar, retirar e depositar **itens** no estoque da rede, conforme as regras do Armazém. Deixe em `false` a opção correspondente a cada integração que quiser manter desligada.
+
+## Armazenamento do [Let's Do]
+
+Os aldeões podem usar armazenamentos de Alpine Whispers, Bakery, Beachparty, Brewery, Camping, Candlelight, Farm & Charm, Furniture, Lili's Pottery, Meadow, Vinery, WilderNature e Wok & Bowl, além do add-on Apple Wood Rebarked. Inclua os blocos no Armazém e deixe espaço para os aldeões chegarem até eles. A integração funciona automaticamente com os mods instalados e respeita os filtros de garrafas nas adegas, plantas nos vasos e peças de armadura nos guarda-roupas.
 
 ## Compatibilidade
 

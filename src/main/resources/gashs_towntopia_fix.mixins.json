@@ -1,5 +1,5 @@
 {
-  "required": true,
+  "required": false,
   "minVersion": "0.8",
   "package": "dev.gasharaujo.towntopiafix.mixin",
   "compatibilityLevel": "JAVA_21",
@@ -25,6 +25,6 @@
     "RoomSchematicViewMixin"
   ],
   "injectors": {
-    "defaultRequire": 1
+    "defaultRequire": 0
   }
 }
