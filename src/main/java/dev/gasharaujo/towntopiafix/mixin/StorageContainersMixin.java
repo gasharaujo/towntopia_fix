@@ -3,6 +3,7 @@ package dev.gasharaujo.towntopiafix.mixin;
 import com.alex.test.village.building.StorageContainers;
 import com.alex.test.village.building.StorageInventory;
 import dev.gasharaujo.towntopiafix.CompatibleBlocks;
+import dev.gasharaujo.towntopiafix.storage.LetsDoDisplayStorage;
 import dev.gasharaujo.towntopiafix.storage.NetworkStorage;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
@@ -25,7 +26,16 @@ abstract class StorageContainersMixin {
     @Inject(method = "inventory", at = @At(value = "INVOKE",
         target = "Lnet/minecraft/world/level/Level;getBlockState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;"),
         cancellable = true)
-    private static void accessStorageNetwork(Level level, BlockPos pos, CallbackInfoReturnable<StorageInventory> result) {
+    private static void accessCompatibleInventory(Level level, BlockPos pos,
+                                                  CallbackInfoReturnable<StorageInventory> result) {
+        if (level.isClientSide() || !level.isLoaded(pos)) {
+            return;
+        }
+        var state = level.getBlockState(pos);
+        if (state.is(LetsDoDisplayStorage.BLOCKS)) {
+            result.setReturnValue(LetsDoDisplayStorage.at(level, pos, state));
+            return;
+        }
         var inventory = NetworkStorage.at(level, pos);
         if (inventory != null) {
             result.setReturnValue(inventory);

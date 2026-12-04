@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "#gashs_towntopia_fix:lets_do_storage",
     { "id": "functionalstorage:acacia_1", "required": false },
     { "id": "functionalstorage:acacia_2", "required": false },
     { "id": "functionalstorage:acacia_4", "required": false },
