@@ -24,7 +24,7 @@ Coloque uma **Interface** do Refined Storage ou uma **ME Interface** do AE2 em u
 
 ## Armazenamento do [Let's Do]
 
-Os aldeões podem usar armários, cômodas, baús, mochilas colocadas no chão e expositores compatíveis de Alpine Whispers, Bakery, Beachparty, Brewery, Camping, Candlelight, Farm & Charm, Furniture, Meadow, Vinery, WilderNature e Wok & Bowl. Inclua os blocos no Armazém e deixe espaço para os aldeões chegarem até eles. A integração funciona automaticamente com os mods instalados e respeita os filtros dos expositores, como garrafas nas adegas e peças de armadura nos guarda-roupas.
+Os aldeões podem usar armazenamentos de Alpine Whispers, Bakery, Beachparty, Brewery, Camping, Candlelight, Farm & Charm, Furniture, Lili's Pottery, Meadow, Vinery, WilderNature e Wok & Bowl, além do add-on Apple Wood Rebarked. Inclua os blocos no Armazém e deixe espaço para os aldeões chegarem até eles. A integração funciona automaticamente com os mods instalados e respeita os filtros de garrafas nas adegas, plantas nos vasos e peças de armadura nos guarda-roupas.
 
 ## Compatibilidade
 
